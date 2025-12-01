@@ -1,0 +1,423 @@
+@media (min-width: 360px) and (max-width: 1440px) {
+
+
+.head{
+    width: 70%;
+    padding: 20px;
+    margin: auto;
+}
+.head img{
+    width: 100%;
+}
+.add-icon{
+    display: none;
+}
+
+.hero-write{
+    width: 80%;
+    height: 100%;
+    align-items: center;
+    text-align: center;
+    margin: auto;
+    margin-top: 80px;
+    font-size: 18px;
+    color: #fff;
+ 
+}
+.hero-write img{
+    width: 100px;
+    border-radius: 50%;
+}
+.hero-write p{
+    margin: 10px auto;
+        font-size: 15px;
+}
+.hero-write h1{
+    margin: 20px auto;
+}
+.hide{
+    display: hide;
+}
+.btns{
+    width: 100%;
+    display: flex;
+    margin: 30px  auto;
+    justify-content: space-between;
+}
+.btn1{
+    width: 53%;
+    border: 1px solid #fff;
+    padding: 10px;
+    border-radius: 5px;
+       cursor: pointer;
+       font-size: 17px;
+}
+.btn2{
+    width: 45%;
+    padding: 10px;
+    font-weight: 100;
+    background-color: rgba(89, 161, 127, 0.881);
+       border-radius: 5px;
+       cursor: pointer;
+             font-size: 17px;
+}
+
+.side-header{
+    width: 200px;
+    /* border: 1px solid red; */
+    height: 100px;
+    margin-right: 90px;
+   margin-top: -210px;
+}
+.arrow{
+    display: none;
+}
+.line-container {
+    position: relative;
+    width: 100px;
+    height: 1px;
+    margin: auto;
+}
+.mobile-social{
+    display: inline-block;
+    float: right;
+    margin-top: -480px;
+    height: 80px;
+}
+
+.mobile-social .ik{
+    margin-bottom: 10px;
+}
+
+.fun-fact{
+    width: 80%;
+}
+.fun-hide{
+    display: none ;
+}
+.fun{
+    width: 20%;
+    margin-top: 40px;
+    text-align: center;
+ 
+}
+.mobile-show{
+    display: block;
+}
+.fun img{
+    width: 40%;
+    height: auto;
+}
+.portfolio h1, .fun-fact h2{
+font-size: 20px;
+text-align: center;
+}
+.fun-write{
+    width: 100%;
+    height: 60px;
+    margin-top: 20px;
+    font-size: 6px;
+    margin-top: auto;
+}
+
+.portfolio{
+    width: 100%;
+    height: 110vh;
+    background-color: #f9f6f6;
+    padding-top:10px ;
+    margin-top: -120px;
+}
+.portfolio h1{
+margin-top: 5px;
+margin: auto;
+width: 200px;
+}
+
+
+
+.flex{
+    display: block;
+}
+.cam{
+    width: 80%;
+    margin: auto;
+    height: 40vh;
+}
+
+.cam .cam-write-p{
+    width: 90%;
+    height: 329px;
+text-align: center;
+margin: auto;
+font-size: 13px;
+}
+
+
+.cam{
+padding: 20px;
+    background-image:linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)),  url(asset/hands\ raised.jpg);
+}
+.cam-write-p  p{
+color: #ededed;
+}
+.cam-write-p h3{
+    margin-bottom: 30px;
+    color: #f9f6f6;
+}
+.cal{
+    width: 80%;
+display: flex;
+font-size: 10px;
+}
+
+.calender{
+    display: flex;
+}
+
+.calender img{
+    width: 10px;
+    height: auto;
+}
+
+
+.see{
+    width: 70%;
+ height: 30px;
+    background-color: rgba(89, 161, 127, 0.881);
+       border-radius: 5px;
+       cursor: pointer;
+       border: none;
+       color: #fff;
+       font-size: 9px;
+}
+
+
+
+.write2{
+   width: 90%;
+    height: 329px;
+text-align: center;
+margin: auto;
+font-size: 10px;
+position: relative;
+margin-bottom: -340px;
+padding: 30px;
+padding-top: 50px;
+}
+.write2 h3{
+    margin-bottom: 30px;
+}
+.cam2{
+    width: 80%;
+    margin: auto;
+    margin-top: 40px;
+    height: 40vh;
+}
+ .cam2 .cam-write-p .see{
+        width: 70%;
+ height: 30px;
+    background-color: rgba(89, 161, 127, 0.881);
+       border-radius: 5px;
+       cursor: pointer;
+       border: none;
+       color: #fff;
+       font-size: 9px;
+       margin-top: -0.1px;
+ }
+
+
+.cam3{
+    width: 100%;
+    height: 20vh;
+     background-position: center;
+     background-size: cover;
+     display: flex;
+}
+.cam3a{
+    width: 50%;
+    height: auto;
+        background-image:linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)),  url(asset/sea\ view.jpg);
+     background-position: center;
+     background-size: cover;
+}
+.cam3b{
+    width: 50%;
+    height: auto;
+     background-image:linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)),  url(asset/dark\ sun.jpg);
+     background-position: center;
+}
+.cam4{
+    width: 100%;
+    height: 20vh;
+   background-image:linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)),  url(asset/water.jpg);
+     background-position: center;
+     background-size: cover;
+}
+
+
+
+
+.fun-fact2{
+    width: 100%;
+    height: 218px;
+    margin: 100px auto;
+   text-align: center;
+   font-family: sans-serif;
+}
+.fun-fact2 h2{
+    font-size: 20px;
+}
+.fun-fact2 p{
+    width: 80%;
+    margin: 30px auto;
+      color: rgb(114, 115, 116);
+    font-size: 13px;
+}
+.fun-fact2 img{
+    width: 80px;
+    height: auto;
+}
+
+.fun-fact2 .all-fun{
+    width: 80%;
+    margin: auto;
+}
+
+
+.fun-fact2 .all-fun .fun{
+    width: 18%;
+}
+
+
+
+
+.fun-fact2 .all-fun .fun img{
+    width: 100%;
+}
+
+.photography{
+    width: 100%;
+    height: 30vh;
+ 
+}
+
+
+.quote{
+    width: 100%;
+    padding: 10px;
+}
+.quote-box{
+    width: 30px;
+    padding: 2px;
+    background-color: rgba(89, 161, 127, 0.881);
+    border-radius: 50%;
+    margin: auto;
+    margin-top: -80px;
+}
+.quote-box img{
+    width: 20px;
+    height: auto;
+}
+.quote p{
+      color: rgb(217, 220, 223);
+      font-size: 15px;
+      margin: 10px auto;
+      width: 100%;
+}
+.quote h3{
+    color: #fff;
+    font-size: 25px;
+}
+
+
+
+.form-box{
+    width:70%;
+    height: 140vh;
+    margin: 90px auto;
+    margin-top: 30px;
+}
+
+.form-head h1{
+    width: 100%;
+    text-align: center;
+}
+
+.form-head p{
+    font-size: 15px;
+    margin: 20px auto;
+     color: rgb(114, 115, 116);
+}
+
+.form-head{
+        text-align: center;
+        padding: 40px;
+}
+input, .messaage{
+    font-size: 10px;
+}
+.submit{
+    width: 100px;
+    border: none;
+    padding: 10px;
+ background-color: rgba(89, 161, 127, 0.881);
+    margin-left: 80px;
+    color: #fff;
+     border-radius: 5px;
+}
+.footer-social{
+    width:11%;
+    margin:20px auto;
+    display: flex;
+}
+.footer-last{
+    width: 100%;
+    font-size: 10px;
+    margin: 30px auto;
+     color: rgb(114, 115, 116);
+     display: flex;
+     justify-content: space-between;
+}
+
+.footer-text{
+    width: 80%;
+    margin: auto;
+    text-align: center;
+    justify-content: center;
+    align-items: center;
+    padding: 30px;
+}
+.footer-social{
+    width: 30%;
+    margin: auto;
+}
+.footer-social img{
+    width: 15px;
+   
+}
+
+.footer-last img{
+    width: 100px;
+}
+
+
+
+
+
+
+
+/* 
+media closing tag */
+}
+
+
+
+@media (min-width: 390px) and (max-width: 844px){
+.mobile-social{
+    display: inline-block;
+    float: right;
+    margin-top: -650px;
+    height: 80px;
+}
+
+}
